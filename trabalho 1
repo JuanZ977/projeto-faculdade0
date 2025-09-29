@@ -1,0 +1,20 @@
+# Sistema de Gestão de Tarefas ✅
+
+Este projeto é um sistema simples de **gestão de tarefas**, onde o usuário pode adicionar, listar e marcar tarefas como concluídas.  
+Ele foi desenvolvido como parte das atividades práticas da disciplina **Design de Experiências**.
+
+---
+
+## 🚀 Tecnologias Utilizadas
+- Python 3
+- Flask
+- HTML/CSS
+- Git/GitHub
+
+---
+
+## 📂 Como Rodar o Projeto
+
+1. Clone este repositório:
+   ```bash
+   git clone https://github.com/JuanZ977/seuprojeto.git
